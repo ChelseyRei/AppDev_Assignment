@@ -46,7 +46,8 @@ namespace CampusMvc.Services
             {
                 Id = student.Id,
                 Name = student.Name,
-                Email = student.Email
+                Email = student.Email,
+                Course = student.Course
             };
     }
 
