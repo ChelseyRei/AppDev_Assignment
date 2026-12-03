@@ -6,6 +6,5 @@ public class Student
     public string FullName { get; set; } = "";
     public string Email { get; set; } = "";
     public string Course { get; set; } = "";
-
     public string Block { get; set; } = "";
 }
