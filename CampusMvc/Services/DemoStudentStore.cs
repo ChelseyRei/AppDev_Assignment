@@ -13,7 +13,7 @@ namespace CampusMvc.Services
         private int _nextId = 2;
         private readonly List<Student> _students = new()
         {
-            new Student { Id = 1, Name = "Ana Cruz",
+            new Student { Id = 1, FullName = "Ana Cruz",
             Email = "ana@example.com",
             Course = "Computer Science"}
         };
@@ -46,9 +46,10 @@ namespace CampusMvc.Services
             => new Student
             {
                 Id = student.Id,
-                Name = student.Name,
+                FullName = student.FullName,
                 Email = student.Email,
                 Course = student.Course,
+                Block = student.Block
             };
     }
 
