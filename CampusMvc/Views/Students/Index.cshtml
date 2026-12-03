@@ -1,0 +1,14 @@
+@model IReadOnlyList<CampusMvc.Models.Student>
+
+<h1>Students</h1>
+<a asp-action="Create">Add student</a>
+<ul>
+    @foreach (var student in Model)
+    {
+        <li>
+            <a asp-action="Details" asp-route-id="@student.Id">
+                @student.Name
+            </a>
+        </li>
+    }
+</ul>
