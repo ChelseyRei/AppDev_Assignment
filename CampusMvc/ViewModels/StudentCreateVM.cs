@@ -9,4 +9,7 @@ public class StudentCreateVm
 
     [Required, EmailAddress]
     public string Email { get; set; } = "";
+
+    [Required, StringLength(80)]
+    public string Course { get; set; } = "";    
 }

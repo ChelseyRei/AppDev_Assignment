@@ -14,7 +14,8 @@ namespace CampusMvc.Services
         private readonly List<Student> _students = new()
         {
             new Student { Id = 1, Name = "Ana Cruz",
-            Email = "ana@example.com"}
+            Email = "ana@example.com",
+            Course = "Computer Science"}
         };
         public IReadOnlyList<Student> GetAll()
         {
@@ -46,7 +47,8 @@ namespace CampusMvc.Services
             {
                 Id = student.Id,
                 Name = student.Name,
-                Email = student.Email
+                Email = student.Email,
+                Course = student.Course,
             };
     }
 
