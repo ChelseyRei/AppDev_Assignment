@@ -2,14 +2,17 @@
 <h1>Add student</h1>
 <form asp-action="Create" method="post">
     <div asp-validation-summary="All"></div>
-    <label asp-for="Name"></label>
-    <input asp-for="Name" />
-    <span asp-validation-for="Name"></span>
+    <label asp-for="FullName"></label>
+    <input asp-for="FullName" />
+    <span asp-validation-for="FullName"></span>
     <label asp-for="Email"></label>
     <input asp-for="Email" />
     <span asp-validation-for="Email"></span>
     <label asp-for="Course"></label>
     <input asp-for="Course"></input>
     <span asp-validation-for="Course"></span>
+    <label asp-for="Block"></label>
+    <input asp-for="Block"></input>
+    <span asp-validation-for="Block"></span>
     <button type="submit">Save</button>
 </form>

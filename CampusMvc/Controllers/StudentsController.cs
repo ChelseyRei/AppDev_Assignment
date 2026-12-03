@@ -39,9 +39,10 @@ namespace CampusMvc.Controllers
 
             _store.Add(new Student
             {
-                Name = input.Name,
+                FullName = input.FullName,
                 Email = input.Email,
-                Course = input.Course
+                Course = input.Course,
+                Block = input.Block
             });
             return RedirectToAction(nameof(Index));
         }
